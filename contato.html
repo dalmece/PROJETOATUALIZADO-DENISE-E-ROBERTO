@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReparaJá - Solicitar orçamento</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <header class="topo">
+        <img src="logo.png" alt="ReparaJá - Sua casa em boas mãos!" class="logo">
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Página inicial</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="contato.html">Solicitar orçamento</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section>
+
+            <h2>Solicitar orçamento</h2>
+
+            <p>
+                Preencha os campos abaixo para solicitar
+                seu serviço de manutenção residencial.
+            </p>
+
+            <form action="#" method="get">
+
+                <label for="nome">Nome completo:</label>
+                <input type="text" id="nome" name="nome"
+                    required minlength="3"
+                    aria-describedby="dica-nome">
+
+                <small id="dica-nome">
+                    Digite seu nome completo.
+                </small>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email"
+                    required aria-describedby="dica-email">
+
+                <small id="dica-email">
+                    Digite um e-mail válido.
+                </small>
+
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone"
+                    required minlength="10"
+                    aria-describedby="dica-telefone">
+
+                <small id="dica-telefone">
+                    Informe seu telefone com DDD.
+                </small>
+
+                <fieldset>
+
+                    <legend>Qual serviço você precisa?</legend>
+
+                    <input type="checkbox" id="eletrica"
+                        name="servico[]" value="Eletrica">
+                    <label for="eletrica">Elétrica</label>
+
+                    <input type="checkbox" id="hidraulica"
+                        name="servico[]" value="Hidraulica">
+                    <label for="hidraulica">Hidráulica</label>
+
+                    <input type="checkbox" id="reparos"
+                        name="servico[]" value="Reparos">
+                    <label for="reparos">Reparos gerais</label>
+
+                    <input type="checkbox" id="pintura"
+                        name="servico[]" value="Pintura">
+                    <label for="pintura">Pintura</label>
+
+                    <input type="checkbox" id="montagem"
+                        name="servico[]" value="Montagem">
+                    <label for="montagem">Montagem de móveis</label>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Qual é o tipo do imóvel?</legend>
+
+                    <input type="radio" id="casa"
+                        name="imovel" value="Casa" required>
+                    <label for="casa">Casa</label>
+
+                    <input type="radio" id="apartamento"
+                        name="imovel" value="Apartamento">
+                    <label for="apartamento">Apartamento</label>
+
+                    <input type="radio" id="comercio"
+                        name="imovel" value="Comercio">
+                    <label for="comercio">Comércio ou escritório</label>
+
+                </fieldset>
+
+                <label for="descricao">
+                    Descreva o serviço que você precisa:
+                </label>
+
+                <textarea id="descricao" name="descricao"
+                    rows="5" required minlength="10"
+                    aria-describedby="dica-descricao"></textarea>
+
+                <small id="dica-descricao">
+                    Explique brevemente qual é o reparo necessário.
+                </small>
+
+                <button type="submit"
+                    aria-label="Enviar solicitação de orçamento">
+                    Enviar solicitação
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>ReparaJá - Sua casa em boas mãos!</p>
+    </footer>
+
+</body>
+</html>
